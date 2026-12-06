@@ -1,6 +1,6 @@
 pkgname=llama.cpp-cuda
 _pkgname=${pkgname%%-cuda}
-_basever=b12904
+_basever=b13023
 _customver=c1
 pkgver=${_basever}.${_customver}
 pkgrel=1
