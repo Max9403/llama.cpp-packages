@@ -1,7 +1,7 @@
 pkgname=llama.cpp-cuda
 _pkgname=${pkgname%%-cuda}
 _basever=b13665
-_customver=c1
+_customver=c3
 pkgver=${_basever}.${_customver}
 pkgrel=1
 pkgdesc="Port of Facebook's LLaMA model in C/C++ (with NVIDIA CUDA optimizations)"
